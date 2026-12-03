@@ -241,3 +241,16 @@ I'm always interested in learning from other developers, reviewing interesting p
 <sub>Made with curiosity, code, and continuous learning.</sub>
 
 </div>
+
+## Portfolio navigation
+
+| Area | Selected repositories |
+| --- | --- |
+| Backend and APIs | [Django Blog](https://github.com/MisaghMomeniB/django-blog-backend), [Go Blog Service](https://github.com/MisaghMomeniB/blog-service-go), [FastAPI Rate Limiter](https://github.com/MisaghMomeniB/fnc-task-ps) |
+| Automation and infrastructure | [pyATS VLAN Verification](https://github.com/MisaghMomeniB/PyATS-VLAN-Verification), [Ansible Laravel Provisioning](https://github.com/MisaghMomeniB/ansible-laravel-nginx-mysql-ubuntu) |
+| AI and data | [Maux RAG API](https://github.com/MisaghMomeniB/Maux-RAG-API), [Data Analysis Projects](https://github.com/MisaghMomeniB/Data-Analysis-Projects) |
+| Developer tools | [Go Task Tracker](https://github.com/MisaghMomeniB/task-tracker-cli-go), [JSON to CSV](https://github.com/MisaghMomeniB/json2csv-go), [System Monitor](https://github.com/MisaghMomeniB/system-monitor-go) |
+| Learning resources | [Go Tutorial](https://github.com/MisaghMomeniB/golang-tutorial), [Java Tutorial](https://github.com/MisaghMomeniB/java-tutorial), [JavaScript Cheat Sheet](https://github.com/MisaghMomeniB/javascript-cheat-sheet) |
+
+Each repository provides its own setup and implementation notes. The collection includes learning exercises and prototypes as well as upstream projects; refer to individual licenses and author credits. Project documentation distinguishes implemented features from planned improvements.
+
